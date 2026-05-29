@@ -1,0 +1,10 @@
+minimumReleaseAge: 0
+nodeLinker: hoisted
+
+allowBuilds:
+  '@parcel/watcher': true
+  core-js: true
+  cypress: true
+  deasync: true
+  ejs: true
+  yorkie: true

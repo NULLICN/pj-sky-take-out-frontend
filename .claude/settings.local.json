@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls node_modules/.package-lock.json)",
+      "Bash(ls package-lock.json)",
+      "Bash(ls pnpm-lock.yaml)",
+      "Bash(ls yarn.lock)",
+      "Bash(npm run *)",
+      "Bash(pnpm install *)",
+      "Bash(npm install *)",
+      "Bash(pnpm --version)",
+      "Bash(rm -rf node_modules)",
+      "Bash(ls node_modules)",
+      "Bash(node -e \"const p = require\\('./node_modules/.pnpm/@vue+cli-service@3.12.1_*/node_modules/@vue/cli-service/package.json'\\); Object.keys\\(p.dependencies\\).filter\\(d => d.includes\\('loader'\\)\\).forEach\\(d => console.log\\(d, p.dependencies[d]\\)\\)\")",
+      "Bash(pnpm config *)",
+      "Bash(pnpm help *)",
+      "WebSearch",
+      "Bash(ls -d node_modules/.pnpm)",
+      "Bash(ls node_modules/ts-loader)",
+      "Bash(node -e \"console.log\\(require\\('vue-router/package.json'\\).version\\)\")",
+      "Bash(node -e \"const p = require\\('vue-router/package.json'\\); console.log\\('types:', p.types\\); console.log\\('typings:', p.typings\\); console.log\\('main:', p.main\\)\")",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/typescript/package.json'\\).version\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/admin/employee/login)"
+    ]
+  }
+}
