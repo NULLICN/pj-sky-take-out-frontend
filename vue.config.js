@@ -22,7 +22,7 @@ module.exports = {
     host:'0.0.0.0',
     public: '0.0.0.0:8888', // 本地的ip:端口号
     port: 8888,
-    open: true,
+    open: false,
     disableHostCheck:true,
     hot:true,//自动保存
     overlay: {
@@ -31,7 +31,9 @@ module.exports = {
     },
     proxy: {
       '/api': {
-        target: 'http://47.109.80.234:8080/admin',
+        target: process.env.npm_lifecycle_event === 'dev'
+          ? 'http://localhost:8080/admin'
+          : 'http://47.109.80.234:8080/admin',
         ws: false,
         secure: false,
         changeOrigin: true,
