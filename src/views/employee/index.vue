@@ -145,6 +145,9 @@ export default class extends Vue {
         // if (!res.data.data.records.length && type === 'search') {
         //   this.$message.error('未搜索到相关员工，请核对员工姓名是否正确')
         // }
+        if (String(res.data.code) === '0') {
+          this.$message.error('未搜索到相关员工，请核对员工姓名是否正确')
+        }
       })
       .catch((err) => {
         this.$message.error('请求出错了：' + err.message)
